@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kordon",
+  "version": "0.1.0",
+  "identifier": "org.kordon.p2p",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:3000",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Kordon — P2P-мессенджер",
+        "width": 1240,
+        "height": 800,
+        "minWidth": 380,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self' asset: http://asset.localhost https://asset.localhost; script-src 'self' 'unsafe-inline'; connect-src 'self' wss: ws: https: http: stun: turn:; media-src 'self' blob: mediastream:; img-src 'self' asset: http://asset.localhost data: blob:; style-src 'self' 'unsafe-inline' asset: http://asset.localhost https://fonts.googleapis.com; font-src 'self' asset: http://asset.localhost data: https://fonts.gstatic.com"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all"
+  }
+}

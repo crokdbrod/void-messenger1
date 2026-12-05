@@ -1,0 +1,17 @@
+[package]
+name = "kordon-p2p"
+version = "0.1.0"
+edition = "2021"
+description = "Kordon Zero-Budget Decentralized P2P Messenger (Tauri v2 host)"
+
+[lib]
+name = "kordon_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
